@@ -1,5 +1,26 @@
 const extraMenuExamples = [
   {
+    title: "Da Pietro｜海鮮與義大利麵",
+    rows: [
+      ["Burrata in bread crust with Trapani-style pesto (€16.80).", "麵包外皮包覆布拉塔起司，搭配特拉帕尼式青醬（€16.80）。", "bread crust 是麵包外皮；burrata 是義大利鮮起司。"],
+      ["Orecchiette with clams and lemon pesto (€29.90).", "蛤蜊檸檬青醬耳朵麵（€29.90）。", "orecchiette 是耳朵形義大利麵；clams 是蛤蜊。"],
+      ["Spaghetti with mussels, cherry tomatoes and ‘pane dei poveri’ (pan-fried bread crumble) (€24.80).", "淡菜、小番茄與香煎麵包碎義大利麵（€24.80）。", "mussels 是淡菜；bread crumble 是麵包碎。"],
+      ["Spaghetti with octopus and shelled chestnut ragù (€27.80).", "章魚栗子慢煮醬義大利麵（€27.80）。", "ragù 指慢煮醬；shelled chestnuts 是去殼栗子。"],
+      ["Spaghetti with blue lobster or spiny lobster (price varies by market).", "藍龍蝦或刺龍蝦義大利麵（價格依市價而定）。", "price varies by market 表示價格隨市價變動。"],
+      ["Bari-style ‘tiella’ with rice, potatoes and mussels (€26.50; to be ordered one day in advance).", "巴里式米飯、馬鈴薯與淡菜烤鍋（€26.50；須提前一天預訂）。", "in advance 表示事先；mussels 是淡菜。"]
+    ]
+  },
+  {
+    title: "法國餐廳｜前菜與主菜",
+    rows: [
+      ["Poached eggs with bacon and mushrooms, white wine sauce (€18).", "水波蛋搭配培根、蘑菇與白酒醬（€18）。", "poached eggs 是水波蛋；white wine sauce 是白酒醬。"],
+      ["Snails in sweet garlic sauce (€18).", "甜蒜醬蝸牛（€18）。", "snails 是蝸牛；garlic 是大蒜。"],
+      ["Butternut and hazelnut ravioli, cecina and parmesan (€18).", "奶油南瓜榛果義大利餃，搭配風乾肉與帕瑪森起司（€18）。", "hazelnut 是榛果；ravioli 是包餡義大利麵。"],
+      ["Lamb tagine, semolina with spices (€28).", "摩洛哥燉羊肉與香料粗麥粉（€28）。", "tagine 是北非燉菜；semolina 是粗麥粉。"],
+      ["Salmon fillet, mixed vegetables, butter sauce with verjuice (€28).", "鮭魚排、綜合蔬菜與青葡萄酸汁奶油醬（€28）。", "fillet 是去骨魚排；verjuice 是未熟葡萄製成的酸汁。"]
+    ]
+  },
+  {
     title: "義式手工菜單｜前菜與起司",
     rows: [
       ["Parmigiana di melanzane (€9.50): fried eggplant with tomato sauce, mozzarella, and Parmesan cheese, baked in the oven.", "茄子帕瑪森焗烤（€9.50）：炸茄子、番茄醬、莫札瑞拉與帕瑪森起司後進烤箱焗烤。", "含茄子、乳製品與油炸食材；baked in the oven 表示經過烤箱焗烤。"],
@@ -195,5 +216,98 @@ const extraMenuExamples = [
     ]
   }
 ];
+
+extraMenuExamples.push(
+  {
+    title: "Da Pietro｜前菜與海鮮",
+    rows: [
+      ["Yellow pumpkin meatballs ‘alla parmigiana’, three-tomato sauce and fried leek nest (€15.80).", "帕瑪森風味黃南瓜丸，搭配三種番茄醬與炸韭蔥巢（€15.80）。", "pumpkin 是南瓜；leek 是韭蔥；fried 是油炸。"],
+      ["White pizza (€7.80); with Parma prosciutto supplement (€8.80).", "白披薩（€7.80）；加帕瑪生火腿版本（€8.80）。", "white pizza 通常沒有番茄醬；prosciutto 是義式火腿。"],
+      ["Langoustine on ice (€14 per piece, subject to availability); sea urchin (€6 per piece, subject to availability).", "冰鎮海螯蝦每隻 €14；海膽每個 €6，視供應情況而定。", "per piece 是每個；subject to availability 表示視供應情況而定。"],
+      ["Grand seafood platter: tuna tartare, sea bass tartare, one scallop, one langoustine, one sea urchin (€40).", "豪華海鮮拼盤：鮪魚塔塔、海鱸魚塔塔、干貝、海螯蝦及海膽（€40）。", "tartare 通常指切碎的生食；platter 是拼盤。"],
+      ["Sautéed mussels, clams and razor clams, garlic bread croutons (€24.80).", "炒淡菜、蛤蜊與蟶子，搭配蒜味麵包丁（€24.80）。", "sautéed 是快炒；razor clams 是蟶子；croutons 是麵包丁。"],
+      ["Sliced scallops, marinated red apple carpaccio, sun-dried tomato purée and black truffle shavings (€24.80).", "干貝薄片、醃漬紅蘋果薄片、日曬番茄泥與黑松露薄片（€24.80）。", "scallops 是干貝；shavings 是削成的薄片。"],
+      ["Mediterranean octopus toast in stew ‘alla diavola’ (spicy), Apulian stracciatella, Italian parsley chlorophyll and chili air (€19.90).", "地中海章魚吐司，搭配辣味燉醬、普利亞起司、義大利巴西里及辣椒泡沫（€19.90）。", "octopus 是章魚；spicy 表示有辣味。"],
+      ["Bluefin tuna tiramisù, salted mascarpone, liquid salad, carasau bread and coffee powder (€19).", "藍鰭鮪魚提拉米蘇，搭配鹹馬斯卡彭、液態沙拉、薄脆麵包及咖啡粉（€19）。", "bluefin tuna 是藍鰭鮪魚；salted 指鹹味。"],
+      ["Bari-style peppered mussels (€17.80).", "巴里式胡椒淡菜（€17.80）。", "peppered 表示以胡椒調味。"],
+      ["Gratinated razor clams flavoured with parsley green bread (€18.80).", "巴西里綠麵包碎焗烤蟶子（€18.80）。", "gratinated 指表面焗烤；parsley 是巴西里。"]
+    ]
+  },
+  {
+    title: "Da Pietro｜義大利麵與燉飯",
+    rows: [
+      ["Tagliolini with garlic, oil and chili, scallops and grilled artichokes (€28.80).", "蒜油辣椒細麵，搭配干貝與烤朝鮮薊（€28.80）。", "scallops 是干貝；artichokes 是朝鮮薊。"],
+      ["Maccheroni with three shellfish (prawns, lobster, langoustine), Apulian stracciatella and toasted almond flakes (€30.80).", "三種甲殼海鮮通心麵：蝦、龍蝦、海螯蝦，搭配普利亞起司及烤杏仁片（€30.80）。", "shellfish 泛指貝類或甲殼類海鮮；almond 是杏仁。"],
+      ["Acquerello risotto ‘alla marinara’, sea urchin flesh and courgette flowers (€32.80).", "海鮮風味燉飯，搭配海膽肉與櫛瓜花（€32.80）。", "sea urchin 是海膽；courgette 是英式英文的櫛瓜。"],
+      ["Squid-ink ravioli filled with roasted calamari, ‘scapece’-style courgette cream and black truffle (€35).", "墨魚汁義大利餃包烤魷魚，搭配櫛瓜醬與黑松露（€35）。", "squid ink 是墨魚汁；filled with 表示內餡為。"],
+      ["Orecchiette with razor clams, dried fava bean purée and spinach (€27.80).", "蟶子耳朵麵，搭配乾蠶豆泥與菠菜（€27.80）。", "fava bean 是蠶豆；purée 是泥狀醬。"],
+      ["Conchiglie with monkfish, seasonal mushrooms and saffron pesto (€28.80).", "貝殼麵搭配鮟鱇魚、時令蘑菇與番紅花青醬（€28.80）。", "monkfish 是鮟鱇魚；seasonal 是當季的。"],
+      ["Mushroom soup, pumpkin fondant, thyme-seared scallops (€25.50).", "蘑菇湯，搭配軟燉南瓜及百里香香煎干貝（€25.50）。", "thyme 是百里香；seared 表示煎至表面上色。"],
+      ["Rigatoni with pink prawns, burrata cream and semi-dried tomato (€26.80).", "粉紅蝦管麵，搭配布拉塔奶醬及半乾番茄（€26.80）。", "prawns 是蝦；semi-dried 是半乾燥的。"],
+      ["Spaghetti with black truffle carbonara (€31.80).", "黑松露卡邦尼義大利麵（€31.80）。", "black truffle 是黑松露；carbonara 是羅馬式蛋起司醬。"],
+      ["Orecchiette with Bari-style three-meat ragù (beef, lamb and veal, slow cooked for six hours) (€26.90).", "巴里式三種肉慢燉醬耳朵麵：牛肉、羊肉與小牛肉慢煮六小時（€26.90）。", "veal 是小牛肉；slow cooked 是慢煮。"]
+    ]
+  },
+  {
+    title: "Da Pietro｜魚、肉與甜點",
+    rows: [
+      ["Double-cooked and grilled octopus, dehydrated olive caviar, burrata fondue and garden vegetables (€38.80).", "雙重烹調後炭烤章魚，搭配橄欖、布拉塔起司醬及時蔬（€38.80）。", "grilled 是烤製；dehydrated 是脫水的。"],
+      ["Pietro’s fritto misto (calamari, octopus, razor clams, scallop) and romaine salad (XL €29.90; XXL €34.90).", "綜合炸海鮮：魷魚、章魚、蟶子與干貝，搭配蘿蔓生菜（XL €29.90；XXL €34.90）。", "fritto misto 是義式綜合炸物；romaine 是蘿蔓生菜。"],
+      ["Baked sea bass fillet in a Piedmont hazelnut crust, steamed clams and a basil vegetable garden (€39.90).", "榛果脆皮烤海鱸魚排，搭配蒸蛤蜊及羅勒蔬菜（€39.90）。", "hazelnut crust 是榛果外殼；steamed 是蒸製。"],
+      ["Bluefin tuna steak in oil seared rare, sautéed mushrooms and basil pesto (€38.80).", "油封微生藍鰭鮪魚排，搭配炒蘑菇與羅勒青醬（€38.80）。", "rare 表示熟度偏生；basil pesto 是羅勒青醬。"],
+      ["Bari-style fish soup (nine types of fish and seafood) (€47.80).", "巴里式魚湯，含九種魚與海鮮（€47.80）。", "seafood 包含魚貝及其他海產。"],
+      ["Beef fillet (approx. 220g), seasonal mushrooms, black truffle ‘sandy’ potatoes and Apulian wine reduction (€39.80).", "約 220 克牛菲力，搭配時令蘑菇、黑松露馬鈴薯與普利亞紅酒濃縮醬（€39.80）。", "approx. 是 approximately 的縮寫，表示約略。"],
+      ["Grilled beef tomahawk, vegetables and potatoes (€89.90 for 2 people, approx. 1.1 kg).", "戰斧牛排搭配蔬菜與馬鈴薯，兩人份約 1.1 公斤（€89.90）。", "for 2 people 表示兩人份；tomahawk 指戰斧牛排。"],
+      ["Classic coffee tiramisù with ladyfinger biscuits (€11).", "經典咖啡提拉米蘇佐手指餅乾（€11）。", "ladyfinger biscuits 是手指餅乾。"],
+      ["Sicilian cannoli with sweet sheep’s-milk ricotta, crushed pistachios, candied fruit and hazelnuts (€11.80).", "西西里甜筒酥餅，內有甜羊奶瑞可塔、碎開心果、蜜餞及榛果（€11.80）。", "candied fruit 是蜜餞；pistachios 是開心果。"],
+      ["Panna cotta with honey, cinnamon and pear (€10.80).", "蜂蜜、肉桂與梨子奶酪（€10.80）。", "cinnamon 是肉桂；pear 是梨子。"],
+      ["Selection of ice creams and sorbets: one scoop €2.60; three scoops €7.80.", "冰淇淋與雪酪：一球 €2.60；三球 €7.80。", "scoop 是冰淇淋的球數；sorbet 是雪酪。"]
+    ]
+  },
+  {
+    title: "套餐與酒單｜閱讀規則",
+    rows: [
+      ["Fish tasting menu: appetizer, starter, pasta, fish and dessert; drinks not included.", "海鮮品嚐套餐：開胃菜、前菜、義大利麵、魚料理及甜點；不含飲料。", "tasting menu 是品嚐套餐；drinks not included 表示飲料另計。"],
+      ["This menu is served for the whole table only.", "此套餐僅提供整桌一同點用。", "whole table 指同桌所有人，點餐前應確認。"],
+      ["In Italy we do not eat pasta or risotto as a side dish. Instead, ask us for a side of vegetables, potatoes or a salad.", "在義大利，義大利麵或燉飯不作為配菜；可另點蔬菜、馬鈴薯或沙拉。", "side dish 是配菜；instead 表示改為。"],
+      ["All our dishes may contain allergens; for more information, please ask our floor staff for our allergen document.", "所有餐點可能含過敏原；如需更多資訊，請向服務人員索取過敏原資料。", "allergens 是過敏原；有嚴重過敏時應直接向店員確認。"],
+      ["All our prices include tax and service.", "所有價格均含稅與服務費。", "tax 是稅；service 指服務費。"],
+      ["White, rosé or red wine by the glass (12.5 cl, €7.50).", "杯裝白酒、粉紅酒或紅酒（12.5 厘升，€7.50）。", "by the glass 是杯裝；rosé 是粉紅酒。"],
+      ["Still water (75 cl, €6); sparkling water (100 cl, €7.20).", "無氣礦泉水（75 厘升，€6）；氣泡水（100 厘升，€7.20）。", "still water 是無氣水；sparkling water 是氣泡水。"],
+      ["Please ask the staff for the wine vintage.", "請向服務人員詢問葡萄酒年份。", "vintage 指葡萄採收年份；酒單列有產區、酒款及瓶裝價格。"]
+    ]
+  },
+  {
+    title: "Hostellerie de Levernois｜法式菜單",
+    rows: [
+      ["Ham parsley terrine, mustard cream (€18).", "火腿巴西里凍佐芥末奶油醬（€18）。", "terrine 是法式陶罐肉凍；mustard 是芥末。"],
+      ["Grilled piece of beef, fries, salad and béarnaise sauce (for 2, €140).", "烤牛肉搭配薯條、沙拉與貝亞恩醬（兩人份 €140）。", "for 2 是兩人份；béarnaise 是奶油蛋黃香草醬。"],
+      ["Pike perch cake, risotto and lobster sauce (for 2, €70).", "梭鱸魚糕、燉飯與龍蝦醬（兩人份 €70）。", "pike perch 是梭鱸；lobster sauce 是龍蝦醬。"],
+      ["Einkorn risotto, yellow wine sauce (€28).", "單粒小麥燉飯搭配黃酒醬（€28）。", "einkorn 是單粒小麥；yellow wine 是黃酒風味葡萄酒。"],
+      ["Cheese plate (€12); chocolate and coffee cake (€12); chestnut, blackcurrant and vanilla tartlet (€12).", "起司盤、巧克力咖啡蛋糕或栗子黑醋栗香草小塔，各 €12。", "blackcurrant 是黑醋栗；tartlet 是小塔。"],
+      ["Floating island with vanilla cream and caramelized dried fruits (for 2, €26; extra €3 per menu).", "香草奶醬浮島甜點佐焦糖乾果（兩人份 €26；套餐加價 €3）。", "floating island 是蛋白霜搭配奶醬的法式甜點；extra 表示加價。"],
+      ["Children’s menu (€22): fish, steak, chicken or pasta with Bolognese sauce; choice of side dish; homemade ice cream.", "兒童餐 €22：魚、牛排、雞肉或肉醬義大利麵，搭配自選配菜與手工冰淇淋。", "choice of side dish 表示配菜可選；homemade 是自製的。"],
+      ["Choice of side dish: fries, pasta or vegetables.", "配菜可選薯條、義大利麵或蔬菜。", "choice of 表示可從列出的選項中選擇。"]
+    ]
+  },
+  {
+    title: "Café Lapérouse｜英文點餐實例",
+    rows: [
+      ["Gratinated onion soup (€16).", "焗烤洋蔥湯（€16）。", "gratinated 表示表面焗烤上色。"],
+      ["Sea bream tartare with yuzu (€22).", "柚子鯛魚塔塔（€22）。", "sea bream 是鯛魚；tartare 通常是生魚切碎料理。"],
+      ["Six large Burgundy snails in their shells, parsley butter (€24).", "六顆帶殼勃根地大蝸牛佐巴西里奶油（€24）。", "in their shells 表示帶殼；parsley butter 是巴西里奶油。"],
+      ["Avocado, feta and fresh herbs on grilled country bread (€17).", "烤鄉村麵包搭配酪梨、菲達起司與新鮮香草（€17）。", "feta 是菲達起司；herbs 是香草。"],
+      ["Caesar salad, grilled chicken, parmesan shavings (€26).", "凱薩沙拉、烤雞肉與帕瑪森起司薄片（€26）。", "grilled chicken 是烤雞；shavings 是薄片。"],
+      ["Fish-and-chips-style goujonnettes, tartare sauce, matchstick fries (€25).", "炸魚條佐塔塔醬與細薯條（€25）。", "tartare sauce 是塔塔醬；matchstick fries 是細薯條。"],
+      ["Lapérouse beef tartare, matchstick fries: raw or seared (€25).", "牛肉塔塔搭配細薯條，可選生食或表面煎過（€25）。", "raw 是生的；seared 是表面煎過。"],
+      ["Sea bass fillet, sauce vierge, mesclun salad (€35).", "海鱸魚排佐清爽番茄橄欖油醬與綜合嫩葉沙拉（€35）。", "sea bass fillet 是海鱸魚排；mesclun 是綜合嫩葉。"],
+      ["Chicken supreme, morel cream, mashed potatoes (€35).", "雞胸肉佐羊肚菌奶油醬與馬鈴薯泥（€35）。", "morel 是羊肚菌；mashed potatoes 是馬鈴薯泥。"],
+      ["Royal rum baba, whipped cream (€16).", "蘭姆酒巴巴蛋糕佐鮮奶油（€16）。", "rum 是蘭姆酒；whipped cream 是鮮奶油。"],
+      ["Profiterole, vanilla ice cream, chocolate sauce (€16).", "泡芙搭配香草冰淇淋與巧克力醬（€16）。", "profiterole 是小泡芙。"],
+      ["A drink, a main and a dessert (€18; for children under 12).", "兒童餐含飲料、主餐與甜點（12 歲以下，€18）。", "main 是主餐；under 12 指未滿 12 歲。"],
+      ["Net prices in euros, taxes and service included. Allergen list on request.", "價格為歐元淨價，含稅及服務費；可要求提供過敏原清單。", "on request 表示可向店家索取。"]
+    ]
+  }
+);
 
 window.LEARNING_DATA.examples.push(...extraMenuExamples);
